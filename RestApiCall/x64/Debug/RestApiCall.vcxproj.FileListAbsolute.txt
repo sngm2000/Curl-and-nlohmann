@@ -1,0 +1,2 @@
+D:\SANGAM\sangam\RestApiCall\x64\Debug\libcurl-d.dll
+D:\SANGAM\sangam\RestApiCall\x64\Debug\zd.dll
